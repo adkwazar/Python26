@@ -23,7 +23,7 @@ entry_b.pack()
 entry_c = tk.Entry(root)
 entry_c.pack()
 
-button_delta = tk.Button(root, text="Oblicz deltę", command=delta)
+button_delta = tk.Button(root, text="Oblicz delte", command=delta)
 button_delta.pack()
 
 l = tk.Label(root, text="Delta = ")
