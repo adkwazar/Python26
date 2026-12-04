@@ -11,8 +11,8 @@ def oblicz():
 
 def delta():
     oblicz()
-    wynik = b**2 - 4*a*c
-    l.config(text=f"Delta = {wynik}")
+    d = b**2 - 4*a*c
+    l.config(text=f"{d}")
 
 entry_a = tk.Entry(root)
 entry_a.pack()
